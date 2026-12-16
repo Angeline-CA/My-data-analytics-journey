@@ -6,11 +6,10 @@ Through the ALX programme, I have explored data types, averages, descriptive and
  Achievements
 - Built a foundation in data analytics.
 - Developed basic Excel and analytical skills.
-- Started understanding how data supports decision-making.
+- Started understanding how data supports decision making.
 
- Challenges and Lessons
+ C
 Some concepts were difficult at first, and balancing work with learning has not always been easy. However, I have learned that mistakes are part of growth, asking questions is important, and consistency matters more than speed.
- Looking Ahead
 I look forward to strengthening my technical skills, working with real datasets and building practical projects.
 I am still a beginner, but I am proud of how far I have come.
 #LifeatALX
