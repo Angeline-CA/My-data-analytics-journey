@@ -1,1 +1,1 @@
-# My-data-analytics-joueney
+# My-data-analytics-journey
