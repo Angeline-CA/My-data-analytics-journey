@@ -1,5 +1,5 @@
 # My-data-analytics-journey
-My Data Analytics Journey 
+
 My journey into Data Analytics has been full of curiosity, challenges and growth.
 Through the ALX programme, I have explored data types, averages, descriptive and prescriptive analytics, conditional statements, operators, algorithms, Excel and data ethics.
 
