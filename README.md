@@ -8,7 +8,7 @@ Through the ALX programme, I have explored data types, averages, descriptive and
 - Developed basic Excel and analytical skills.
 - Started understanding how data supports decision making.
 
- C
+ 
 Some concepts were difficult at first, and balancing work with learning has not always been easy. However, I have learned that mistakes are part of growth, asking questions is important, and consistency matters more than speed.
 I look forward to strengthening my technical skills, working with real datasets and building practical projects.
 I am still a beginner, but I am proud of how far I have come.
